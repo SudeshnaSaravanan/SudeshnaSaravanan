@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Sudeshna
+QA engineer (life-science software) moving into SDET / test engineering.
 
-<!--
-**SudeshnaSaravanan/SudeshnaSaravanan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I'm building (Dec 2026 - Dec 2027)
+- Test design and API/SQL testing projects
+- Java and Python automation frameworks (Selenium, Playwright, REST Assured)
+- DSA practice in Java
+- AI-assisted QA experiments
 
-Here are some ideas to get you started:
+## Currently learning
+Test design -> SQL -> APIs -> Java -> Python -> DSA -> automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Pinned projects
+(coming as I build them)
+
+## Contact
+www.linkedin.com/in/sudeshna-saravanan-b44872202
